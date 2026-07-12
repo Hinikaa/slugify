@@ -1,0 +1,9 @@
+{
+  "name": "slugify",
+  "version": "1.0.0",
+  "description": "Slugify/transliterate text for filenames and URLs, zero dependencies.",
+  "main": "slugify.js",
+  "bin": { "slugify": "./slugify.js" },
+  "scripts": { "test": "node test.js" },
+  "license": "MIT"
+}
