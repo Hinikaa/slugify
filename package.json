@@ -1,9 +1,24 @@
 {
   "name": "slugify",
   "version": "1.0.0",
-  "description": "Slugify/transliterate text for filenames and URLs, zero dependencies.",
+  "description": "Slugify and transliterate text for filenames and URLs — zero dependencies.",
   "main": "slugify.js",
-  "bin": { "slugify": "./slugify.js" },
-  "scripts": { "test": "node test.js" },
+  "bin": {
+    "slugify": "./slugify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "slugify",
+    "slug",
+    "transliterate",
+    "unicode",
+    "cli",
+    "rename"
+  ],
   "license": "MIT"
 }
